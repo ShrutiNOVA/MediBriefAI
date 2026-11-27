@@ -1,0 +1,192 @@
+import { Appointment, ClinicalBrief, Patient } from '@/types';
+
+export const DEMO_DOCTOR = {
+  id: 'doc-sharma-101',
+  fullName: 'Dr. Sharma',
+  role: 'doctor',
+  department: 'General Medicine',
+};
+
+export const FEATURED_PATIENT: Patient = {
+  id: 'pat-ananya-1042',
+  fullName: 'Ananya Rao',
+  age: 42,
+  gender: 'Female',
+  preferredLanguage: 'hinglish',
+  phoneNumber: '+91 98765 43210',
+};
+
+export const INITIAL_DEMO_APPOINTMENTS: Appointment[] = [
+  {
+    id: 'apt-1042',
+    patientId: FEATURED_PATIENT.id,
+    doctorId: DEMO_DOCTOR.id,
+    patientName: 'Ananya Rao',
+    doctorName: 'Dr. Sharma',
+    age: 42,
+    department: 'General Medicine',
+    appointmentToken: 'MB-1042',
+    appointmentTime: '10:30 AM',
+    status: 'ready_for_review',
+    chiefComplaint: 'Fever and general weakness for 3 days',
+    createdAt: new Date().toISOString(),
+  },
+  {
+    id: 'apt-1043',
+    patientId: 'pat-rajesh-1043',
+    doctorId: DEMO_DOCTOR.id,
+    patientName: 'Rajesh Kumar',
+    doctorName: 'Dr. Sharma',
+    age: 56,
+    department: 'General Medicine',
+    appointmentToken: 'MB-1043',
+    appointmentTime: '11:00 AM',
+    status: 'waiting',
+    chiefComplaint: 'Blood pressure check & mild headache',
+    createdAt: new Date().toISOString(),
+  },
+  {
+    id: 'apt-1044',
+    patientId: 'pat-priya-1044',
+    doctorId: DEMO_DOCTOR.id,
+    patientName: 'Priya Patel',
+    doctorName: 'Dr. Sharma',
+    age: 29,
+    department: 'General Medicine',
+    appointmentToken: 'MB-1044',
+    appointmentTime: '09:45 AM',
+    status: 'completed',
+    chiefComplaint: 'Allergic rhinitis and nasal congestion',
+    createdAt: new Date().toISOString(),
+  },
+  {
+    id: 'apt-1045',
+    patientId: 'pat-vikram-1045',
+    doctorId: DEMO_DOCTOR.id,
+    patientName: 'Vikram Singh',
+    doctorName: 'Dr. Sharma',
+    age: 61,
+    department: 'General Medicine',
+    appointmentToken: 'MB-1045',
+    appointmentTime: '10:00 AM',
+    status: 'under_consultation',
+    chiefComplaint: 'Type 2 Diabetes routine follow-up',
+    createdAt: new Date().toISOString(),
+  },
+];
+
+export const INITIAL_CLINICAL_BRIEF: ClinicalBrief = {
+  id: 'brief-1042',
+  sessionId: 'session-1042',
+  appointmentId: 'apt-1042',
+  patientName: 'Ananya Rao',
+  patientAge: 42,
+  appointmentToken: 'MB-1042',
+  doctorName: 'Dr. Sharma',
+  department: 'General Medicine',
+  structuredData: {
+    chiefComplaint: {
+      value: 'Fever accompanied by generalized body weakness and fatigue.',
+      duration: '3 days (Patient confirmed)',
+      severity: 'Moderate (38.3°C / 101°F reported peak)',
+      onset: 'Sudden onset on Tuesday evening',
+    },
+    symptomTimeline: [
+      {
+        symptom: 'Fever',
+        duration: '3 days',
+        progression: 'Intermittent spikes in evening, relieved temporarily by Paracetamol',
+      },
+      {
+        symptom: 'Body Weakness',
+        duration: '3 days',
+        progression: 'Gradual increase, reduced appetite',
+      },
+      {
+        symptom: 'Mild Dry Cough',
+        duration: '1 day',
+        progression: 'Started yesterday morning',
+      },
+    ],
+    existingConditions: [
+      {
+        key: 'diabetes',
+        label: 'Type 2 Diabetes Mellitus',
+        value: 'Diagnosed 4 years ago. Managed with Metformin 500mg BD.',
+        source: 'patient_reported',
+        confirmationStatus: 'confirmed',
+      },
+      {
+        key: 'hypertension',
+        label: 'Hypertension',
+        value: 'No history of high blood pressure reported.',
+        source: 'patient_reported',
+        confirmationStatus: 'confirmed',
+      },
+    ],
+    currentMedications: [
+      {
+        name: 'Paracetamol 650mg',
+        dosage: '1 tablet as needed',
+        timing: 'Taken yesterday for fever',
+        source: 'patient_reported',
+      },
+      {
+        name: 'Metformin 500mg',
+        dosage: 'Twice daily after meals',
+        timing: 'Regular daily user',
+        source: 'patient_reported',
+      },
+    ],
+    allergies: [
+      {
+        allergen: 'Penicillin',
+        reaction: 'Mild skin rash & itching (reported in 2021)',
+        source: 'patient_reported',
+      },
+    ],
+    labValues: [
+      {
+        testName: 'Fasting Blood Sugar (FBS)',
+        result: '138 mg/dL',
+        unit: 'mg/dL',
+        referenceRange: '70-99 mg/dL',
+        isAbnormal: true,
+        source: 'document_extracted',
+      },
+      {
+        testName: 'HbA1c',
+        result: '7.1%',
+        unit: '%',
+        referenceRange: '< 5.7%',
+        isAbnormal: true,
+        source: 'document_extracted',
+      },
+      {
+        testName: 'Complete Blood Count (CBC) - WBC',
+        result: '11,200',
+        unit: '/mcL',
+        referenceRange: '4,500-11,000 /mcL',
+        isAbnormal: true,
+        source: 'document_extracted',
+      },
+    ],
+    uncertainFields: [
+      {
+        key: 'cough_duration',
+        label: 'Dry Cough Duration',
+        value: '1-2 days reported during voice intake',
+        source: 'patient_reported',
+        confirmationStatus: 'unconfirmed',
+        isUncertain: true,
+        uncertaintyReason: 'Patient mentioned cough started "recently", exact onset unverified.',
+      },
+    ],
+    atAGlanceSummary: '42yo female with Type 2 Diabetes presenting with 3-day history of fever, fatigue, and mild dry cough. Took Paracetamol yesterday. Recent HbA1c 7.1% and elevated WBC count extracted from uploaded lab report.',
+  },
+  summary: 'Patient Ananya Rao (42F, MB-1042) reports 3 days of fever and fatigue with existing Type 2 Diabetes. Has taken Paracetamol. Uploaded lab report shows FBS 138 mg/dL and HbA1c 7.1%.',
+  patientConfirmed: true,
+  doctorVerified: false,
+  createdAt: new Date().toISOString(),
+  updatedAt: new Date().toISOString(),
+};

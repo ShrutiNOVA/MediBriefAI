@@ -1,0 +1,130 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/app/_not-found/page-4b4ce198ae27a083.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/css/60d04edd299f1635.css",
+      "static/chunks/app/layout-c0ba4bb378d6e851.js"
+    ],
+    "/doctor/dashboard/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/doctor/dashboard/page-c4f3325bc0c79c62.js"
+    ],
+    "/doctor/login/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/doctor/login/page-296e0d9aea43ebc1.js"
+    ],
+    "/demo/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/demo/page-17deb5cf4a34903a.js"
+    ],
+    "/patient/check-in/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/patient/check-in/page-96be0b5c39888b68.js"
+    ],
+    "/doctor/patients/[appointmentId]/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/doctor/patients/[appointmentId]/page-747f382811f2eea8.js"
+    ],
+    "/patient/intake/[sessionId]/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/app/patient/intake/[sessionId]/page-7f00edf6f7bec569.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/page-a10284149231080e.js"
+    ],
+    "/patient/documents/[sessionId]/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/patient/documents/[sessionId]/page-4ad6bf02c2946e74.js"
+    ],
+    "/patient/consent/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/patient/consent/page-c57eebf9049c5971.js"
+    ],
+    "/doctor/settings/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/doctor/settings/page-d4026aa7cf549a4f.js"
+    ],
+    "/reception/dashboard/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/reception/dashboard/page-20c5cc2e6af70617.js"
+    ],
+    "/reception/login/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/reception/login/page-91600a417af1f103.js"
+    ],
+    "/patient/review/[sessionId]/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/patient/review/[sessionId]/page-8fb945b53567855b.js"
+    ],
+    "/patient/success/[sessionId]/page": [
+      "static/chunks/webpack-c81f7fd28659d64f.js",
+      "static/chunks/fd9d1056-af1ed6966f4aee94.js",
+      "static/chunks/117-79c86daa9b22f28e.js",
+      "static/chunks/main-app-2529bbb05a3292d3.js",
+      "static/chunks/399-2e4e4e61c22dd74f.js",
+      "static/chunks/app/patient/success/[sessionId]/page-c829d59b3c00390d.js"
+    ]
+  }
+}

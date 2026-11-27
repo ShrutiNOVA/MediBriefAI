@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  medibrief-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: medibrief-ai-app
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+    restart: unless-stopped
